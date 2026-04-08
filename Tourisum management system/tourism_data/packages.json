@@ -1,0 +1,86 @@
+[
+  {
+    "id": "P001",
+    "name": "Paris Romantic Getaway",
+    "destination_id": "D001",
+    "days": 7,
+    "price": 85000,
+    "includes": "Flights, 5★ Hotel, City Tour, Seine Cruise",
+    "max_people": 20,
+    "available_seats": 20,
+    "category": "Romantic",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "P002",
+    "name": "Tokyo Explorer",
+    "destination_id": "D002",
+    "days": 10,
+    "price": 95000,
+    "includes": "Flights, 4★ Hotel, JR Pass, Mount Fuji Day Trip",
+    "max_people": 15,
+    "available_seats": 13,
+    "category": "Adventure",
+    "difficulty": "Moderate"
+  },
+  {
+    "id": "P003",
+    "name": "Bali Bliss",
+    "destination_id": "D003",
+    "days": 8,
+    "price": 55000,
+    "includes": "Flights, Beachfront Resort, Spa, Temple Tour",
+    "max_people": 25,
+    "available_seats": 25,
+    "category": "Relaxation",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "P004",
+    "name": "New York City Rush",
+    "destination_id": "D004",
+    "days": 6,
+    "price": 110000,
+    "includes": "Flights, Manhattan Hotel, Broadway Show, Museum Pass",
+    "max_people": 18,
+    "available_seats": 18,
+    "category": "City",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "P005",
+    "name": "Dubai Luxe Experience",
+    "destination_id": "D005",
+    "days": 5,
+    "price": 75000,
+    "includes": "Flights, 5★ Hotel, Desert Safari, Burj Khalifa Visit",
+    "max_people": 20,
+    "available_seats": 16,
+    "category": "Luxury",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "P006",
+    "name": "Maldives Overwater Dream",
+    "destination_id": "D006",
+    "days": 7,
+    "price": 175000,
+    "includes": "Seaplane, Overwater Villa, Snorkeling, All-Meals",
+    "max_people": 10,
+    "available_seats": 5,
+    "category": "Luxury",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "P007",
+    "name": "Diu-Daman",
+    "destination_id": "D009",
+    "days": 4,
+    "price": 20000,
+    "includes": "All meals and all services",
+    "max_people": 20,
+    "available_seats": 13,
+    "category": "Relaxation",
+    "difficulty": "Easy"
+  }
+]

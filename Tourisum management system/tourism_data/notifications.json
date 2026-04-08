@@ -1,0 +1,59 @@
+[
+  {
+    "message": "Customer 'lav patel' saved ✅",
+    "timestamp": "2026-04-07 18:51:30"
+  },
+  {
+    "message": "📅 New booking B0001 by lav patel for Tokyo Explorer on 2026-04-07",
+    "timestamp": "2026-04-07 18:52:05"
+  },
+  {
+    "message": "Booking B0001 → Confirmed",
+    "timestamp": "2026-04-07 18:52:23"
+  },
+  {
+    "key": "ADVANCE_B0001_2026-04-07",
+    "message": "⚠️ ADVANCE ALERT: Trip 'Tokyo Explorer' for lav patel is in 0 day(s)! (2026-04-07)",
+    "timestamp": "2026-04-07 18:53:21"
+  },
+  {
+    "message": "Customer 'zeel sakhiya' saved ✅",
+    "timestamp": "2026-04-07 22:12:02"
+  },
+  {
+    "message": "📅 New booking B0002 by zeel sakhiya for Maldives Overwater Dream on 2027-04-07",
+    "timestamp": "2026-04-07 22:13:33"
+  },
+  {
+    "message": "Booking B0002 → Confirmed",
+    "timestamp": "2026-04-07 22:13:57"
+  },
+  {
+    "message": "Customer 'rishi jadav' saved ✅",
+    "timestamp": "2026-04-08 07:20:04"
+  },
+  {
+    "message": "📅 New booking B0003 by rishi jadav for Dubai Luxe Experience on 2027-04-08",
+    "timestamp": "2026-04-08 07:20:49"
+  },
+  {
+    "message": "Booking B0003 → Confirmed",
+    "timestamp": "2026-04-08 07:21:08"
+  },
+  {
+    "message": "Destination 'Diu' saved ✅",
+    "timestamp": "2026-04-08 07:30:25"
+  },
+  {
+    "message": "Customer 'Akshayrajsinh Zala' saved ✅",
+    "timestamp": "2026-04-08 07:32:19"
+  },
+  {
+    "message": "Package 'Diu-Daman' saved ✅",
+    "timestamp": "2026-04-08 07:34:49"
+  },
+  {
+    "message": "📅 New booking B0004 by Akshayrajsinh Zala for Diu-Daman on 2026-04-08",
+    "timestamp": "2026-04-08 07:35:27"
+  }
+]

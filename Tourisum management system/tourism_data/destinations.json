@@ -1,0 +1,110 @@
+[
+  {
+    "id": "D001",
+    "name": "Paris",
+    "country": "France",
+    "continent": "Europe",
+    "description": "The City of Light – Eiffel Tower, Louvre, Seine River.",
+    "rating": 4.9,
+    "currency": "EUR",
+    "language": "French",
+    "best_season": "Apr-Jun",
+    "emoji": "🗼"
+  },
+  {
+    "id": "D002",
+    "name": "Tokyo",
+    "country": "Japan",
+    "continent": "Asia",
+    "description": "Ultra-modern city blending tradition and technology.",
+    "rating": 4.8,
+    "currency": "JPY",
+    "language": "Japanese",
+    "best_season": "Mar-May",
+    "emoji": "🗾"
+  },
+  {
+    "id": "D003",
+    "name": "Bali",
+    "country": "Indonesia",
+    "continent": "Asia",
+    "description": "Tropical paradise with temples, rice terraces, and beaches.",
+    "rating": 4.7,
+    "currency": "IDR",
+    "language": "Balinese",
+    "best_season": "May-Sep",
+    "emoji": "🌴"
+  },
+  {
+    "id": "D004",
+    "name": "New York",
+    "country": "USA",
+    "continent": "Americas",
+    "description": "The Big Apple – Times Square, Central Park, Statue of Liberty.",
+    "rating": 4.8,
+    "currency": "USD",
+    "language": "English",
+    "best_season": "Sep-Nov",
+    "emoji": "🗽"
+  },
+  {
+    "id": "D005",
+    "name": "Dubai",
+    "country": "UAE",
+    "continent": "Asia",
+    "description": "City of gold – Burj Khalifa, desert safaris, luxury malls.",
+    "rating": 4.7,
+    "currency": "AED",
+    "language": "Arabic",
+    "best_season": "Nov-Mar",
+    "emoji": "🏙"
+  },
+  {
+    "id": "D006",
+    "name": "Maldives",
+    "country": "Maldives",
+    "continent": "Asia",
+    "description": "Crystal waters, overwater bungalows, coral reefs.",
+    "rating": 4.9,
+    "currency": "MVR",
+    "language": "Dhivehi",
+    "best_season": "Nov-Apr",
+    "emoji": "🏝"
+  },
+  {
+    "id": "D007",
+    "name": "Rome",
+    "country": "Italy",
+    "continent": "Europe",
+    "description": "Eternal City – Colosseum, Vatican, Trevi Fountain.",
+    "rating": 4.8,
+    "currency": "EUR",
+    "language": "Italian",
+    "best_season": "Apr-Jun",
+    "emoji": "🏛"
+  },
+  {
+    "id": "D008",
+    "name": "Sydney",
+    "country": "Australia",
+    "continent": "Oceania",
+    "description": "Opera House, Harbour Bridge, Bondi Beach.",
+    "rating": 4.7,
+    "currency": "AUD",
+    "language": "English",
+    "best_season": "Dec-Feb",
+    "emoji": "🦘"
+  },
+  {
+    "id": "D009",
+    "name": "Diu",
+    "country": "India",
+    "continent": "Asia",
+    "description": "",
+    "rating": 5.0,
+    "currency": "Indian",
+    "language": "Gujarati",
+    "best_season": "Winter",
+    "emoji": ""
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "101",
+    "name": "lav patel",
+    "email": "lav@gmail.com",
+    "phone": "1234567890",
+    "passport": "1234567890",
+    "nationality": "india",
+    "dob": "2007-07-21",
+    "address": "rajkot, bulliding name Nilesh"
+  },
+  {
+    "id": "102",
+    "name": "zeel sakhiya",
+    "email": "zeel@gmail.com",
+    "phone": "1234567890",
+    "passport": "1234567890",
+    "nationality": "india",
+    "dob": "2007-01-24",
+    "address": "mavdi"
+  },
+  {
+    "id": "103",
+    "name": "rishi jadav",
+    "email": "rishi@gmail.com",
+    "phone": "1234567890",
+    "passport": "1234567890",
+    "nationality": "india",
+    "dob": "2007-03-09",
+    "address": "mavdi"
+  },
+  {
+    "id": "104",
+    "name": "Akshayrajsinh Zala",
+    "email": "akshayraj@gmail.com",
+    "phone": "9510820576",
+    "passport": "",
+    "nationality": "India",
+    "dob": "2005-04-18",
+    "address": "Surendranagar"
+  }
+]

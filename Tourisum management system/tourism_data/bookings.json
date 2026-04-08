@@ -1,0 +1,58 @@
+[
+  {
+    "id": "B0001",
+    "customer_id": "101",
+    "customer_name": "lav patel",
+    "package_id": "P002",
+    "package_name": "Tokyo Explorer",
+    "num_people": 2,
+    "travel_date": "2026-04-07",
+    "return_date": "2026-04-17",
+    "total_price": 190000,
+    "advance_paid": 0,
+    "status": "Confirmed",
+    "booked_on": "2026-04-07 18:52"
+  },
+  {
+    "id": "B0002",
+    "customer_id": "102",
+    "customer_name": "zeel sakhiya",
+    "package_id": "P006",
+    "package_name": "Maldives Overwater Dream",
+    "num_people": 5,
+    "travel_date": "2027-04-07",
+    "return_date": "2027-04-14",
+    "total_price": 875000,
+    "advance_paid": 10005,
+    "status": "Confirmed",
+    "booked_on": "2026-04-07 22:13"
+  },
+  {
+    "id": "B0003",
+    "customer_id": "103",
+    "customer_name": "rishi jadav",
+    "package_id": "P005",
+    "package_name": "Dubai Luxe Experience",
+    "num_people": 4,
+    "travel_date": "2027-04-08",
+    "return_date": "2027-04-13",
+    "total_price": 300000,
+    "advance_paid": 5000,
+    "status": "Confirmed",
+    "booked_on": "2026-04-08 07:20"
+  },
+  {
+    "id": "B0004",
+    "customer_id": "104",
+    "customer_name": "Akshayrajsinh Zala",
+    "package_id": "P007",
+    "package_name": "Diu-Daman",
+    "num_people": 2,
+    "travel_date": "2026-04-08",
+    "return_date": "2026-04-12",
+    "total_price": 40000,
+    "advance_paid": 0,
+    "status": "Pending",
+    "booked_on": "2026-04-08 07:35"
+  }
+]
